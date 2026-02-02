@@ -1,0 +1,98 @@
+{
+  "version": "5.10.1",
+  "flags": {},
+  "shapes": [
+    {
+      "label": "page",
+      "points": [
+        [
+          1.0987654320987872,
+          0.5061728395061635
+        ],
+        [
+          337.0,
+          0.19772358829597975
+        ],
+        [
+          337.0,
+          96.0
+        ],
+        [
+          0.0,
+          96.0
+        ]
+      ],
+      "group_id": null,
+      "description": "",
+      "shape_type": "polygon",
+      "flags": {},
+      "mask": null
+    },
+    {
+      "label": "ar_word",
+      "points": [
+        [
+          197.3950617283951,
+          12.851851851851848
+        ],
+        [
+          309.74074074074076,
+          89.08641975308642
+        ]
+      ],
+      "group_id": null,
+      "description": "تكرار",
+      "shape_type": "rectangle",
+      "flags": {},
+      "mask": null
+    },
+    {
+      "label": "ar_word",
+      "points": [
+        [
+          25.172839506172863,
+          5.444444444444443
+        ],
+        [
+          174.24691358024694,
+          80.75308641975307
+        ]
+      ],
+      "group_id": null,
+      "description": "المناظر",
+      "shape_type": "rectangle",
+      "flags": {},
+      "mask": null
+    },
+    {
+      "label": "ar_line",
+      "points": [
+        [
+          26.315789473684205,
+          7.380116959064324
+        ],
+        [
+          315.20467836257285,
+          12.009746588693943
+        ],
+        [
+          313.04418453541246,
+          93.49122807017542
+        ],
+        [
+          26.315789473684205,
+          84.84925276153345
+        ]
+      ],
+      "group_id": null,
+      "description": "تكرار المناظر",
+      "shape_type": "polygon",
+      "flags": {},
+      "mask": null
+    }
+  ],
+  "imagePath": "..\\images\\te_a_d_000059.jpg",
+  "imageData": null,
+  "imageHeight": 97,
+  "imageWidth": 338
+}

@@ -1,0 +1,11 @@
+onnxruntime
+imgviz
+PyQt5
+loguru
+natsort
+osam
+scikit-image
+opencv-python
+easyocr
+pytesseract
+numpy

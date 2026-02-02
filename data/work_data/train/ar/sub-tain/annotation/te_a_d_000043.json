@@ -1,0 +1,36 @@
+{
+  "version": "5.10.0",
+  "flags": {},
+  "shapes": [
+    {
+      "label": "ar_word",
+      "points": [
+        [
+          7.988764044943815,
+          17.308988764044948
+        ],
+        [
+          131.02247191011236,
+          18.99438202247191
+        ],
+        [
+          132.14606741573036,
+          98.39513108614233
+        ],
+        [
+          6.677902621722841,
+          95.96067415730337
+        ]
+      ],
+      "group_id": null,
+      "description": "جذْعي،",
+      "shape_type": "polygon",
+      "flags": {},
+      "mask": null
+    }
+  ],
+  "imagePath": "..\\images\\te_a_d_000043.jpg",
+  "imageData": null,
+  "imageHeight": 129,
+  "imageWidth": 198
+}

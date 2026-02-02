@@ -1,0 +1,333 @@
+GPU PACK CREATED.
+
+On Ubuntu server:
+1) Copy this whole folder to server (scp/rsync).
+2) Create venv and install requirements.
+3) Point notebook paths to:
+   DATA_ROOT = D:\BUID\Year 4 2025 - 2026\capston\OCR_data_gpu_pack\data\work_data
+   OUT_DIR   = D:\BUID\Year 4 2025 - 2026\capston\OCR_data_gpu_pack\outputs
+
+Arabic training data included:
+  data/work_data/train/ar/sub-tain/images
+  data/work_data/train/ar/sub-tain/annotation
+
+Here’s a **README.md** you can copy into your GitHub repo (or into the `OCR_data_gpu_pack/` folder). It’s written so that anything path-uncertain is explained as a placeholder.
+
+---
+
+## README.md (Ubuntu GPU Server Step-by-Step)
+
+```md
+# OCR Auto-Annotation (Arabic) — Ubuntu GPU Server Guide
+
+This repo/workflow trains an Arabic auto-annotation model using **only**:
+- `work_data/train/ar/sub-tain/` (images + LabelMe annotations)
+Then tests on:
+- `work_data/valid/ar/documents/images/` (images only; predictions saved elsewhere without overwriting)
+
+> Notes:
+> - The model outputs LabelMe JSON predictions (polygons) into a NEW folder.
+> - Existing annotations are not overwritten.
+
+---
+
+## 1) Expected Folder Layout on Ubuntu
+
+You can place the project anywhere, but it should look like this:
+
+```
+
+<PROJECT_ROOT>/
+repo/                          # this GitHub repo (code + notebooks)
+data/
+work_data/
+train/ar/sub-tain/images/
+train/ar/sub-tain/annotation/
+valid/ar/documents/images/               # for testing (optional but recommended)
+outputs/
+checkpoints/                 # saved models
+predictions/                 # predicted LabelMe JSON
+
+````
+
+### What each path means
+- `repo/` : cloned GitHub code (not the dataset)
+- `data/work_data/...` : your dataset folders copied from your laptop (images + annotation)
+- `outputs/` : created on the server; holds training checkpoints and predictions
+
+If you used a “pack folder” like `OCR_data_gpu_pack/`, then:
+- `<PROJECT_ROOT>` can be `OCR_data_gpu_pack/`
+- `repo/` and `data/` and `outputs/` should already exist (or you create them)
+
+---
+
+## 2) Clone Repo (or copy repo folder)
+
+### Option A: Git clone
+```bash
+mkdir -p <PROJECT_ROOT>
+cd <PROJECT_ROOT>
+git clone <YOUR_GITHUB_REPO_URL> repo
+````
+
+### Option B: If you uploaded a pack folder already
+
+If you uploaded `OCR_data_gpu_pack/` to Ubuntu, then:
+
+* set `<PROJECT_ROOT>` to that folder
+* you already have `repo/`, `data/`, `outputs/`
+
+---
+
+## 3) Copy Data to the Server (IMPORTANT)
+
+You MUST copy these dataset folders into:
+`<PROJECT_ROOT>/data/work_data/`
+
+Minimum required for training:
+
+* `work_data/train/ar/sub-tain/images/`
+* `work_data/train/ar/sub-tain/annotation/`
+
+Recommended for testing:
+
+* `work_data/valid/ar/documents/images/`
+
+### Example (from your laptop using rsync)
+
+> Replace `user@server` and `<PROJECT_ROOT>` with your real server username and path.
+
+```bash
+rsync -av --progress "/path/on/laptop/work_data/train/ar/sub-tain/" \
+  user@server:<PROJECT_ROOT>/data/work_data/train/ar/sub-tain/
+
+rsync -av --progress "/path/on/laptop/work_data/valid/ar/documents/images/" \
+  user@server:<PROJECT_ROOT>/data/work_data/valid/ar/documents/images/
+```
+
+### Verify folders exist (on Ubuntu)
+
+```bash
+ls -la <PROJECT_ROOT>/data/work_data/train/ar/sub-tain/images | head
+ls -la <PROJECT_ROOT>/data/work_data/train/ar/sub-tain/annotation | head
+ls -la <PROJECT_ROOT>/data/work_data/valid/ar/documents/images | head
+```
+
+---
+
+## 4) Create Python Environment (venv)
+
+```bash
+cd <PROJECT_ROOT>/repo
+python3 -m venv .venv
+source .venv/bin/activate
+python -m pip install -U pip
+```
+
+---
+
+## 5) Install Dependencies
+
+### If you have a requirements file
+
+```bash
+pip install -r requirements-gpu.txt
+```
+
+If you DO NOT have `requirements-gpu.txt`, install common essentials:
+
+```bash
+pip install notebook jupyterlab numpy opencv-python pillow tqdm shapely pycocotools matplotlib
+pip install easyocr
+```
+
+### Install PyTorch with CUDA
+
+This depends on the server CUDA version.
+Check CUDA:
+
+```bash
+nvidia-smi
+```
+
+Then install the matching torch build (choose ONE command from PyTorch site).
+Example (CUDA 11.8):
+
+```bash
+pip install torch torchvision --index-url https://download.pytorch.org/whl/cu118
+```
+
+---
+
+## 6) Confirm GPU Works
+
+```bash
+python -c "import torch; print('cuda:', torch.cuda.is_available()); print(torch.cuda.get_device_name(0) if torch.cuda.is_available() else 'NO GPU')"
+```
+
+If it prints `cuda: True`, you are good.
+
+---
+
+## 7) Run the Notebook
+
+### Start Jupyter
+
+```bash
+cd <PROJECT_ROOT>/repo
+source .venv/bin/activate
+jupyter notebook --no-browser --port 8888 --ip 0.0.0.0
+```
+
+Then on your laptop, SSH port-forward:
+
+```bash
+ssh -L 8888:localhost:8888 user@server
+```
+
+Open in browser:
+
+* [http://localhost:8888](http://localhost:8888)
+
+### Open this notebook
+
+Use the updated notebook filename in the repo, for example:
+
+* `Arabic_AutoAnnotation_MaskRCNN_ResNet50_SubTrain_DualRecognizers_Filtered_UPDATED_v2.ipynb`
+
+---
+
+## 8) Paths to Set in the Notebook
+
+Inside the notebook you will see variables like:
+
+* WORK_DATA_ROOT (should point to `<PROJECT_ROOT>/data/work_data`)
+* OUTPUT_ROOT (should point to `<PROJECT_ROOT>/outputs`)
+
+If the notebook supports environment variables, you can set them before running Jupyter:
+
+```bash
+export OCR_WORK_DATA="<PROJECT_ROOT>/data/work_data"
+export OCR_OUTPUTS="<PROJECT_ROOT>/outputs"
+```
+
+If not supported, just edit the path cells in the notebook to match:
+
+* `<PROJECT_ROOT>/data/work_data`
+* `<PROJECT_ROOT>/outputs`
+
+---
+
+## 9) What Training Uses (Arabic only)
+
+Training data:
+
+* `<PROJECT_ROOT>/data/work_data/train/ar/sub-tain/images`
+* `<PROJECT_ROOT>/data/work_data/train/ar/sub-tain/annotation`
+
+Testing data (example):
+
+* `<PROJECT_ROOT>/data/work_data/valid/ar/documents/images`
+
+Predictions output (example):
+
+* `<PROJECT_ROOT>/outputs/predictions/pred_valid_ar_documents/`
+
+The notebook should be configured to:
+
+* NOT overwrite existing JSON
+* Save predictions into a separate folder
+
+---
+
+## 10) View Predictions in LabelMe (Ubuntu)
+
+Install labelme in a separate venv OR reuse the same env.
+
+```bash
+source <PROJECT_ROOT>/repo/.venv/bin/activate
+pip install labelme
+```
+
+Open LabelMe:
+
+```bash
+labelme <PROJECT_ROOT>/data/work_data/valid/ar/documents/images \
+  --output <PROJECT_ROOT>/outputs/predictions/pred_valid_ar_documents \
+  --nodata
+```
+
+This lets you review model predictions without touching original annotations.
+
+---
+
+## 11) Troubleshooting
+
+### A) “No module named ...”
+
+Make sure venv is activated:
+
+```bash
+source <PROJECT_ROOT>/repo/.venv/bin/activate
+```
+
+### B) GPU not detected
+
+* Check `nvidia-smi`
+* Torch must match CUDA.
+* Install correct torch CUDA wheel.
+
+### C) Paths not found
+
+Print and verify these folders exist:
+
+```bash
+ls -la <PROJECT_ROOT>/data/work_data/train/ar/sub-tain/images | head
+ls -la <PROJECT_ROOT>/data/work_data/train/ar/sub-tain/annotation | head
+```
+
+### D) Notebook runs but outputs empty predictions
+
+Common reasons:
+
+* Wrong label names in your LabelMe JSONs (must match what training expects)
+* Images/annotations mismatch (file stem mismatch)
+* Very strict score threshold (lower threshold)
+
+---
+
+## 12) What You Should Fill In
+
+Replace these placeholders:
+
+* `<PROJECT_ROOT>`: where you placed the project folder on Ubuntu
+* `<YOUR_GITHUB_REPO_URL>`: your repo link
+* `user@server`: your SSH username and server host/IP
+
+````
+
+---
+
+### Extra: the *one-liner* to verify everything is in place
+Once you decide `<PROJECT_ROOT>`, run:
+
+```bash
+python - <<'PY'
+from pathlib import Path
+root = Path("<PROJECT_ROOT>").expanduser()
+paths = [
+  root/"repo",
+  root/"data/work_data/train/ar/sub-tain/images",
+  root/"data/work_data/train/ar/sub-tain/annotation",
+  root/"data/work_data/valid/ar/documents/images",
+  root/"outputs",
+]
+for p in paths:
+  print(("✅" if p.exists() else "❌"), p)
+PY
+````
+
+Just replace `<PROJECT_ROOT>`.
+
+If you tell me what folder name you’ll actually use on Ubuntu (example: `~/ocr_project/OCR_data_gpu_pack`), I can rewrite the README with the exact paths already filled in.
+

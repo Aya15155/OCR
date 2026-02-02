@@ -1,0 +1,584 @@
+{
+  "version": "5.10.1",
+  "flags": {},
+  "shapes": [
+    {
+      "label": "ar_line",
+      "points": [
+        [
+          833.0,
+          773.0
+        ],
+        [
+          2357.0,
+          773.0
+        ],
+        [
+          2357.0,
+          921.0
+        ],
+        [
+          833.0,
+          921.0
+        ]
+      ],
+      "group_id": null,
+      "description": "سترى الحقيقة...والوجود...بصورة مغايرة لكل ما عشت",
+      "shape_type": "polygon",
+      "flags": {},
+      "mask": null
+    },
+    {
+      "label": "ar_line",
+      "points": [
+        [
+          1130.0,
+          630.0
+        ],
+        [
+          2240.0,
+          505.0
+        ],
+        [
+          2480.0,
+          655.0
+        ],
+        [
+          2480.0,
+          740.0
+        ],
+        [
+          1125.0,
+          730.0
+        ]
+      ],
+      "group_id": null,
+      "description": "لن يكون هناك سقوط...فعالمك مجرد نهوض.",
+      "shape_type": "polygon",
+      "flags": {},
+      "mask": null
+    },
+    {
+      "label": "ar_word",
+      "points": [
+        [
+          2360.0,
+          620.0
+        ],
+        [
+          2455.0,
+          625.0
+        ],
+        [
+          2455.0,
+          740.0
+        ],
+        [
+          2360.0,
+          725.0
+        ]
+      ],
+      "group_id": null,
+      "description": "لن",
+      "shape_type": "polygon",
+      "flags": {},
+      "mask": null
+    },
+    {
+      "label": "ar_word",
+      "points": [
+        [
+          2220.0,
+          600.0
+        ],
+        [
+          2360.0,
+          605.0
+        ],
+        [
+          2360.0,
+          725.0
+        ],
+        [
+          2210.0,
+          710.0
+        ]
+      ],
+      "group_id": null,
+      "description": "يكون",
+      "shape_type": "polygon",
+      "flags": {},
+      "mask": null
+    },
+    {
+      "label": "ar_word",
+      "points": [
+        [
+          2035.0,
+          565.0
+        ],
+        [
+          2220.0,
+          580.0
+        ],
+        [
+          2220.0,
+          710.0
+        ],
+        [
+          2040.0,
+          690.0
+        ]
+      ],
+      "group_id": null,
+      "description": "هناك",
+      "shape_type": "polygon",
+      "flags": {},
+      "mask": null
+    },
+    {
+      "label": "ar_word",
+      "points": [
+        [
+          1745.0,
+          570.0
+        ],
+        [
+          2050.0,
+          565.0
+        ],
+        [
+          2050.0,
+          725.0
+        ],
+        [
+          1755.0,
+          715.0
+        ]
+      ],
+      "group_id": null,
+      "description": "سقوط...",
+      "shape_type": "polygon",
+      "flags": {},
+      "mask": null
+    },
+    {
+      "label": "ar_word",
+      "points": [
+        [
+          1490.0,
+          595.0
+        ],
+        [
+          1765.0,
+          560.0
+        ],
+        [
+          1755.0,
+          720.0
+        ],
+        [
+          1515.0,
+          720.0
+        ]
+      ],
+      "group_id": null,
+      "description": "فعالمك",
+      "shape_type": "polygon",
+      "flags": {},
+      "mask": null
+    },
+    {
+      "label": "ar_word",
+      "points": [
+        [
+          1350.0,
+          620.0
+        ],
+        [
+          1495.0,
+          595.0
+        ],
+        [
+          1520.0,
+          725.0
+        ],
+        [
+          1345.0,
+          720.0
+        ]
+      ],
+      "group_id": null,
+      "description": "مجرد",
+      "shape_type": "polygon",
+      "flags": {},
+      "mask": null
+    },
+    {
+      "label": "ar_word",
+      "points": [
+        [
+          1120.0,
+          615.0
+        ],
+        [
+          1345.0,
+          610.0
+        ],
+        [
+          1345.0,
+          730.0
+        ],
+        [
+          1135.0,
+          730.0
+        ]
+      ],
+      "group_id": null,
+      "description": "نهوض.",
+      "shape_type": "polygon",
+      "flags": {},
+      "mask": null
+    },
+    {
+      "label": "ar_word",
+      "points": [
+        [
+          2190.0,
+          785.0
+        ],
+        [
+          2360.0,
+          765.0
+        ],
+        [
+          2360.0,
+          935.0
+        ],
+        [
+          2175.0,
+          925.0
+        ]
+      ],
+      "group_id": null,
+      "description": "سترى",
+      "shape_type": "polygon",
+      "flags": {},
+      "mask": null
+    },
+    {
+      "label": "ar_word",
+      "points": [
+        [
+          1945.0,
+          750.0
+        ],
+        [
+          2175.0,
+          765.0
+        ],
+        [
+          2180.0,
+          930.0
+        ],
+        [
+          1930.0,
+          920.0
+        ]
+      ],
+      "group_id": null,
+      "description": "الحقيقة",
+      "shape_type": "polygon",
+      "flags": {},
+      "mask": null
+    },
+    {
+      "label": "ar_word",
+      "points": [
+        [
+          1605.0,
+          780.0
+        ],
+        [
+          1855.0,
+          765.0
+        ],
+        [
+          1845.0,
+          940.0
+        ],
+        [
+          1600.0,
+          930.0
+        ]
+      ],
+      "group_id": null,
+      "description": "والوجود",
+      "shape_type": "polygon",
+      "flags": {},
+      "mask": null
+    },
+    {
+      "label": "ar_word",
+      "points": [
+        [
+          1335.0,
+          780.0
+        ],
+        [
+          1550.0,
+          785.0
+        ],
+        [
+          1550.0,
+          925.0
+        ],
+        [
+          1345.0,
+          930.0
+        ]
+      ],
+      "group_id": null,
+      "description": "بصورة",
+      "shape_type": "polygon",
+      "flags": {},
+      "mask": null
+    },
+    {
+      "label": "ar_word",
+      "points": [
+        [
+          1160.0,
+          785.0
+        ],
+        [
+          1345.0,
+          785.0
+        ],
+        [
+          1345.0,
+          930.0
+        ],
+        [
+          1175.0,
+          925.0
+        ]
+      ],
+      "group_id": null,
+      "description": "مغايرة",
+      "shape_type": "polygon",
+      "flags": {},
+      "mask": null
+    },
+    {
+      "label": "ar_word",
+      "points": [
+        [
+          1045.0,
+          795.0
+        ],
+        [
+          1170.0,
+          785.0
+        ],
+        [
+          1175.0,
+          945.0
+        ],
+        [
+          1055.0,
+          945.0
+        ]
+      ],
+      "group_id": null,
+      "description": "لكل",
+      "shape_type": "polygon",
+      "flags": {},
+      "mask": null
+    },
+    {
+      "label": "ar_word",
+      "points": [
+        [
+          960.0,
+          795.0
+        ],
+        [
+          1040.0,
+          795.0
+        ],
+        [
+          1050.0,
+          955.0
+        ],
+        [
+          990.0,
+          920.0
+        ]
+      ],
+      "group_id": null,
+      "description": "ما",
+      "shape_type": "polygon",
+      "flags": {},
+      "mask": null
+    },
+    {
+      "label": "ar_word",
+      "points": [
+        [
+          840.0,
+          820.0
+        ],
+        [
+          960.0,
+          820.0
+        ],
+        [
+          1000.0,
+          940.0
+        ],
+        [
+          830.0,
+          940.0
+        ]
+      ],
+      "group_id": null,
+      "description": "عشت",
+      "shape_type": "polygon",
+      "flags": {},
+      "mask": null
+    },
+    {
+      "label": "ar_word",
+      "points": [
+        [
+          2300.0,
+          960.0
+        ],
+        [
+          2445.0,
+          970.0
+        ],
+        [
+          2445.0,
+          1065.0
+        ],
+        [
+          2300.0,
+          1050.0
+        ]
+      ],
+      "group_id": null,
+      "description": "به.",
+      "shape_type": "polygon",
+      "flags": {},
+      "mask": null
+    },
+    {
+      "label": "page",
+      "points": [
+        [
+          2550.0,
+          295.0
+        ],
+        [
+          2290.0,
+          135.0
+        ],
+        [
+          1830.0,
+          115.0
+        ],
+        [
+          1360.0,
+          195.0
+        ],
+        [
+          970.0,
+          255.0
+        ],
+        [
+          570.0,
+          335.0
+        ],
+        [
+          520.0,
+          335.0
+        ],
+        [
+          520.0,
+          755.0
+        ],
+        [
+          510.0,
+          1325.0
+        ],
+        [
+          490.0,
+          1905.0
+        ],
+        [
+          460.0,
+          2465.0
+        ],
+        [
+          440.0,
+          2955.0
+        ],
+        [
+          430.0,
+          3375.0
+        ],
+        [
+          500.0,
+          3465.0
+        ],
+        [
+          1000.0,
+          3545.0
+        ],
+        [
+          1320.0,
+          3625.0
+        ],
+        [
+          1820.0,
+          3715.0
+        ],
+        [
+          2150.0,
+          3705.0
+        ],
+        [
+          2460.0,
+          3605.0
+        ],
+        [
+          2470.0,
+          2845.0
+        ],
+        [
+          2500.0,
+          2045.0
+        ],
+        [
+          2550.0,
+          1355.0
+        ],
+        [
+          2560.0,
+          905.0
+        ]
+      ],
+      "group_id": null,
+      "description": "",
+      "shape_type": "polygon",
+      "flags": {},
+      "mask": null
+    }
+  ],
+  "imagePath": "..\\images\\te_a_d_000050.jpg",
+  "imageData": null,
+  "imageHeight": 4000,
+  "imageWidth": 3000
+}

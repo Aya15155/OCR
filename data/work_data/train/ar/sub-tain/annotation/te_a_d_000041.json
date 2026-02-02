@@ -1,0 +1,332 @@
+{
+  "version": "5.10.1",
+  "flags": {},
+  "shapes": [
+    {
+      "label": "page",
+      "points": [
+        [
+          209.090909090909,
+          311.3636363636364
+        ],
+        [
+          240.909090909091,
+          3497.7272727272725
+        ],
+        [
+          2340.909090909091,
+          3552.272727272727
+        ],
+        [
+          2286.363636363636,
+          215.90909090909093
+        ]
+      ],
+      "group_id": null,
+      "description": "",
+      "shape_type": "polygon",
+      "flags": {},
+      "mask": null
+    },
+    {
+      "label": "ar_word",
+      "points": [
+        [
+          1944.0677966101696,
+          1581.35593220339
+        ],
+        [
+          2098.305084745763,
+          1669.491525423729
+        ]
+      ],
+      "group_id": null,
+      "description": "س3:",
+      "shape_type": "rectangle",
+      "flags": {},
+      "mask": null
+    },
+    {
+      "label": "ar_word",
+      "points": [
+        [
+          1830.5084745762713,
+          1561.0169491525426
+        ],
+        [
+          1932.2033898305085,
+          1671.1864406779662
+        ]
+      ],
+      "group_id": null,
+      "description": "هل",
+      "shape_type": "rectangle",
+      "flags": {},
+      "mask": null
+    },
+    {
+      "label": "ar_word",
+      "points": [
+        [
+          1638.9830508474577,
+          1562.7118644067798
+        ],
+        [
+          1823.7288135593221,
+          1688.1355932203392
+        ]
+      ],
+      "group_id": null,
+      "description": "العدم",
+      "shape_type": "rectangle",
+      "flags": {},
+      "mask": null
+    },
+    {
+      "label": "ar_word",
+      "points": [
+        [
+          1469.491525423729,
+          1586.4406779661017
+        ],
+        [
+          1632.2033898305085,
+          1698.3050847457628
+        ]
+      ],
+      "group_id": null,
+      "description": "يعني",
+      "shape_type": "rectangle",
+      "flags": {},
+      "mask": null
+    },
+    {
+      "label": "ar_word",
+      "points": [
+        [
+          1106.7796610169491,
+          1567.7966101694917
+        ],
+        [
+          1464.406779661017,
+          1698.3050847457628
+        ]
+      ],
+      "group_id": null,
+      "description": "الاشئ...؟",
+      "shape_type": "rectangle",
+      "flags": {},
+      "mask": null
+    },
+    {
+      "label": "ar_word",
+      "points": [
+        [
+          1032.2033898305085,
+          1581.35593220339
+        ],
+        [
+          1101.6949152542375,
+          1684.7457627118645
+        ]
+      ],
+      "group_id": null,
+      "description": "أم",
+      "shape_type": "rectangle",
+      "flags": {},
+      "mask": null
+    },
+    {
+      "label": "ar_word",
+      "points": [
+        [
+          955.9322033898305,
+          1598.3050847457628
+        ],
+        [
+          1030.5084745762713,
+          1689.8305084745764
+        ]
+      ],
+      "group_id": null,
+      "description": "أن",
+      "shape_type": "rectangle",
+      "flags": {},
+      "mask": null
+    },
+    {
+      "label": "ar_word",
+      "points": [
+        [
+          732.2033898305085,
+          1600.0
+        ],
+        [
+          949.1525423728814,
+          1686.4406779661017
+        ]
+      ],
+      "group_id": null,
+      "description": "حتمية",
+      "shape_type": "rectangle",
+      "flags": {},
+      "mask": null
+    },
+    {
+      "label": "ar_word",
+      "points": [
+        [
+          574.5762711864407,
+          1603.3898305084747
+        ],
+        [
+          735.5932203389831,
+          1706.7796610169491
+        ]
+      ],
+      "group_id": null,
+      "description": "وجود",
+      "shape_type": "rectangle",
+      "flags": {},
+      "mask": null
+    },
+    {
+      "label": "ar_word",
+      "points": [
+        [
+          1833.898305084746,
+          1706.7796610169491
+        ],
+        [
+          1964.406779661017,
+          1796.6101694915255
+        ]
+      ],
+      "group_id": null,
+      "description": "هذا",
+      "shape_type": "rectangle",
+      "flags": {},
+      "mask": null
+    },
+    {
+      "label": "ar_word",
+      "points": [
+        [
+          1596.6101694915255,
+          1713.5593220338983
+        ],
+        [
+          1825.4237288135594,
+          1805.084745762712
+        ]
+      ],
+      "group_id": null,
+      "description": "الوجود",
+      "shape_type": "rectangle",
+      "flags": {},
+      "mask": null
+    },
+    {
+      "label": "ar_word",
+      "points": [
+        [
+          1352.542372881356,
+          1715.2542372881358
+        ],
+        [
+          1596.6101694915255,
+          1818.6440677966102
+        ]
+      ],
+      "group_id": null,
+      "description": "تقتضي",
+      "shape_type": "rectangle",
+      "flags": {},
+      "mask": null
+    },
+    {
+      "label": "ar_word",
+      "points": [
+        [
+          1152.542372881356,
+          1723.7288135593221
+        ],
+        [
+          1354.2372881355932,
+          1820.3389830508474
+        ]
+      ],
+      "group_id": null,
+      "description": "ضرورة",
+      "shape_type": "rectangle",
+      "flags": {},
+      "mask": null
+    },
+    {
+      "label": "ar_word",
+      "points": [
+        [
+          983.0508474576271,
+          1735.5932203389832
+        ],
+        [
+          1144.0677966101696,
+          1827.1186440677966
+        ]
+      ],
+      "group_id": null,
+      "description": "وجود",
+      "shape_type": "rectangle",
+      "flags": {},
+      "mask": null
+    },
+    {
+      "label": "ar_word",
+      "points": [
+        [
+          693.2203389830509,
+          1713.5593220338983
+        ],
+        [
+          971.1864406779662,
+          1820.3389830508474
+        ]
+      ],
+      "group_id": null,
+      "description": "العدم...؟",
+      "shape_type": "rectangle",
+      "flags": {},
+      "mask": null
+    },
+    {
+      "label": "ar_line",
+      "points": [
+        [
+          2084.019370460047,
+          1554.2372881355932
+        ],
+        [
+          555.2058111380142,
+          1603.3898305084747
+        ],
+        [
+          553.5108958837769,
+          1830.5084745762715
+        ],
+        [
+          2095.8837772397083,
+          1805.084745762712
+        ]
+      ],
+      "group_id": null,
+      "description": "س3:هل العدم يعني الاشيء..؟أم أن حتمية وجود هذا الوجود تقتضي ضرورة وجود العدم...؟",
+      "shape_type": "polygon",
+      "flags": {},
+      "mask": null
+    }
+  ],
+  "imagePath": "..\\images\\te_a_d_000041.jpg",
+  "imageData": null,
+  "imageHeight": 4000,
+  "imageWidth": 3000
+}
